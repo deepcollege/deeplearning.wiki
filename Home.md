@@ -6,17 +6,17 @@ Welcome to the DeepLearning tour wiki!
 - Linear Regression
 - Gradient Descent (No framework)
 - Forward props & Back props
-- Multilayer perceptron
+- Multilayer Perceptron
 - Neural Net (No framework, only numpy)
    - vectors & tensors
-   - Different neural net layers (dense, dropout, maxpooling layers)
+   - Different neural net layers (dense, dropout, max-pooling layers)
 - Data preprocessing (house price dataset, catvsdog, IMDB)
 - CNN (Pytorch, TF, Keras) -> classify whales photos
 - Callbacks (early stopping and etc)
 - TF Dashboard
 - Training model in the cloud
 - Sentiment Analysis (binary classification)
-- Sentiment analysis (multi classification)
+- Sentiment analysis (multi-classification)
 - Word2vec
 - Generate song lyrics and stories
 - Hyperparameter tuning
@@ -27,7 +27,11 @@ Welcome to the DeepLearning tour wiki!
 - CycleGAN
 - Reinforcement learning
 
-### Study group role models
+### Why does this page exist?
+
+Purpose of this page is to maintain topics to be explored in a centric forum where people can contribute to add new topics or reorder them in the correct order of learning.
+
+### References / Study group role models
 - https://github.com/sachinruk/deepschool.io
 - https://github.com/the-deep-learners/study-group
 - https://machinelearningmastery.com/deep-learning-with-python/
