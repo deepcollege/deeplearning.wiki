@@ -2,7 +2,7 @@ Welcome to the DeepLearning tour wiki!
 
 ### The tour sequence
 
--Linear Classifier
+- Linear Classifier
 - Linear Regression
 - Gradient Descent (No framework)
 - Forward props & Back props
@@ -26,3 +26,9 @@ Welcome to the DeepLearning tour wiki!
 - StarGAN
 - CycleGAN
 - Reinforcement learning
+
+### Study group role models
+- https://github.com/sachinruk/deepschool.io
+- https://github.com/the-deep-learners/study-group
+- https://machinelearningmastery.com/deep-learning-with-python/
+   - It is a book but we may pick some topics from this
