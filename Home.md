@@ -22,6 +22,7 @@ Welcome to the DeepLearning tour wiki!
 - Hyperparameter tuning
 - Feature engineering
 - Linear regression Kaggle competition using the above knowledge
+- Generative Models
 - GAN basic
 - StarGAN
 - CycleGAN
