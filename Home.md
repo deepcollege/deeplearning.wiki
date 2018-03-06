@@ -1,5 +1,6 @@
 Welcome to the DeepLearning tour wiki!
 
+_The tour sequence is now moved to the homepage README.md_
 ### The tour sequence
 
 - Linear Classifier
