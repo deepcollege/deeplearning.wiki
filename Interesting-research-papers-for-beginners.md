@@ -1,0 +1,1 @@
+CNN explained - https://arxiv.org/pdf/1311.2901v3.pdf
